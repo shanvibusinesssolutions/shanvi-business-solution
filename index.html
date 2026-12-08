@@ -210,6 +210,27 @@ body:after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;opac
 @media(max-width:680px){.scope-grid{grid-template-columns:1fr}.tender-clarity{align-items:flex-start;flex-direction:column}.tender-clarity .btn{width:100%}.service-disclaimer{font-size:.82rem;padding:16px}.faq-item{padding:0 16px}.nav-links{max-height:calc(100vh - 110px);overflow:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.service-enquire{transition:none}}
 
+
+/* V12 trust and transparency sections */
+.trust-section{background:linear-gradient(145deg,rgba(28,34,92,.20),rgba(8,24,53,.18),rgba(31,123,143,.08))}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.trust-card{padding:24px;border-radius:22px;border:1px solid rgba(184,197,255,.24);background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(104,83,190,.12),rgba(33,201,220,.07));backdrop-filter:blur(18px);box-shadow:0 18px 48px rgba(0,0,0,.19);transition:transform .25s,border-color .25s,box-shadow .25s}
+.trust-card:hover{transform:translateY(-6px);border-color:rgba(111,229,255,.6);box-shadow:0 22px 55px rgba(29,179,220,.14)}
+.trust-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:15px;margin-bottom:15px;font-size:1.5rem;font-weight:900;color:#fff;background:linear-gradient(135deg,#7c3aed,#2563eb,#06b6d4);box-shadow:0 8px 26px rgba(83,104,245,.3)}
+.trust-card h3{font-size:1.02rem;margin:0 0 10px}.trust-card p{color:#cbd7eb;font-size:.9rem;margin:0;line-height:1.7}
+.policy-section{background:radial-gradient(ellipse at 15% 20%,rgba(124,58,237,.16),transparent 55%),radial-gradient(ellipse at 85% 80%,rgba(6,182,212,.12),transparent 50%)}
+.policy-panel{padding:clamp(24px,5vw,48px);border:1px solid rgba(246,205,125,.3);border-radius:28px;background:linear-gradient(125deg,rgba(255,255,255,.1),rgba(63,55,135,.18),rgba(11,114,139,.12));backdrop-filter:blur(20px);box-shadow:0 25px 70px rgba(0,0,0,.22)}
+.policy-panel h2{font-size:clamp(2rem,4vw,3.4rem);line-height:1.12;margin:15px 0 20px}
+.policy-panel p{max-width:1000px;color:#d4deed;line-height:1.8}
+.policy-note{margin-top:22px;padding:17px 19px;border-radius:16px;border:1px solid rgba(255,201,115,.28);background:rgba(255,188,77,.09);color:#f5e7c9;line-height:1.7}
+.credential-panel{display:flex;align-items:flex-start;gap:20px;padding:26px;border-radius:24px;border:1px solid rgba(109,231,201,.28);background:linear-gradient(120deg,rgba(16,185,129,.12),rgba(59,130,246,.1),rgba(139,92,246,.12));backdrop-filter:blur(18px)}
+.credential-mark{flex:0 0 52px;height:52px;display:grid;place-items:center;border-radius:16px;background:linear-gradient(135deg,#059669,#06b6d4);color:white;font-size:1.7rem;font-weight:900}
+.credential-panel h3{margin:2px 0 10px}.credential-panel p{color:#d0dcec;line-height:1.75;margin:0 0 8px}
+.credential-muted,.credential-foot{color:#aebbd1!important;font-size:.88rem}
+.credential-foot{margin-top:14px}
+@media(max-width:950px){.trust-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.trust-grid{grid-template-columns:1fr}.credential-panel{flex-direction:column}.policy-panel{padding:23px}}
+
 </style>
 </head>
 <body>
@@ -217,7 +238,7 @@ body:after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;opac
 <header class="nav-shell">
  <nav class="nav" aria-label="Main navigation">
   <a class="brand" href="#home"><img src="assets/shanvi-logo.webp" alt="Shanvi Business Solution emblem"><span><strong>SHANVI BUSINESS SOLUTION</strong><small>GROWING BUSINESSES · TRANSFORMING FUTURES</small></span></a>
-  <div class="nav-links" id="navLinks"><a href="#home" class="active">Home</a><a href="#services">Services / सेवाएँ</a><a href="#about">About</a><a href="#why-us">Why Shanvi</a><a href="#service-scope">Service Process</a><a href="#process">How We Work</a><a href="#faq">FAQ</a><a href="#business">Who We Help</a><a href="#contact">Contact</a></div>
+  <div class="nav-links" id="navLinks"><a href="#home" class="active">Home</a><a href="#services">Services / सेवाएँ</a><a href="#about">About</a><a href="#why-us">Why Shanvi</a><a href="#commitments">Commitments</a><a href="#service-policy">Service Policy</a><a href="#credentials">Credentials</a><a href="#service-scope">Service Process</a><a href="#process">How We Work</a><a href="#faq">FAQ</a><a href="#business">Who We Help</a><a href="#contact">Contact</a></div>
   <a class="nav-cta" href="#contact">Start a Project ↗</a>
   <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
  </nav>
@@ -309,6 +330,54 @@ body:after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;opac
    <article class="why-card reveal"><div class="why-icon">♧</div><h3>Responsible handling</h3><p>We respect document privacy and work within applicable authorisations. Official approvals remain with the relevant government department. / दस्तावेज़ों की गोपनीयता और अधिकृत प्रक्रिया का ध्यान।</p><span class="why-kicker">Responsibility · जिम्मेदारी</span></article>
   </div>
   <div class="why-promise reveal"><strong>Our commitment / हमारा संकल्प:</strong> Clear discussion, realistic commitments and practical support — no false guarantees of government approval, fixed outcomes or timelines.</div>
+ </div>
+</section>
+
+
+<section class="section trust-section" id="commitments">
+ <div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">Professional commitments · हमारी कार्य प्रतिबद्धताएँ</div>
+   <h2>Trust built on <span class="gold">clarity, not claims.</span></h2>
+   <p>हम ग्राहक को सही जानकारी, व्यवस्थित दस्तावेज़ी सहायता और काम की स्थिति के बारे में स्पष्ट संवाद देने का प्रयास करते हैं।</p>
+  </div>
+  <div class="trust-grid">
+   <article class="trust-card reveal"><div class="trust-icon">₹</div><h3>Transparent Charges / स्पष्ट शुल्क</h3><p>काम शुरू करने से पहले सेवा शुल्क, संभावित सरकारी/पोर्टल शुल्क और अतिरिक्त खर्च अलग-अलग बताए जाएँगे।</p></article>
+   <article class="trust-card reveal"><div class="trust-icon">▤</div><h3>Document Checklist / दस्तावेज़ सूची</h3><p>सेवा और मामले के अनुसार आवश्यक दस्तावेज़ों की सूची तथा कमी की जानकारी साझा की जाएगी।</p></article>
+   <article class="trust-card reveal"><div class="trust-icon">↻</div><h3>Status Communication / स्थिति की जानकारी</h3><p>जहाँ जानकारी उपलब्ध हो, ग्राहक को कार्य की प्रगति, लंबित जानकारी और अगले कदम बताए जाएँगे।</p></article>
+   <article class="trust-card reveal"><div class="trust-icon">⌑</div><h3>Responsible Handling / जिम्मेदार दस्तावेज़ प्रबंधन</h3><p>केवल आवश्यक दस्तावेज़ माँगने और उन्हें सहमत कार्य के लिए सीमित रूप से उपयोग करने का सिद्धांत।</p></article>
+  </div>
+ </div>
+</section>
+<section class="section policy-section" id="service-policy">
+ <div class="wrap policy-panel reveal">
+  <div class="eyebrow">Important service policy · महत्वपूर्ण सेवा नीति</div>
+  <h2>Your Application. Our Support.<br><span class="gold">Authority's Decision.</span></h2>
+  <p>Shanvi Business Solution आवेदन, दस्तावेज़ तैयार करने और सहमत प्रक्रिया में सहायता प्रदान करता है। आवेदन की स्वीकृति, अस्वीकृति, प्रमाणपत्र जारी करना, लाइसेंस या टेंडर का निर्णय संबंधित विभाग, पोर्टल, खरीदार या सक्षम प्राधिकरण के अधिकार क्षेत्र में है।</p>
+  <p>We do not guarantee government approvals, licences, certificates, tender awards or fixed processing timelines. Decisions and timelines depend on the relevant authority, applicable rules, document completeness and case-specific requirements.</p>
+  <p>यदि विभाग अतिरिक्त दस्तावेज़, स्पष्टीकरण या सुधार माँगता है, तो उपलब्ध सूचना के आधार पर ग्राहक को अगले कदम समझाने में सहायता की जाएगी। अतिरिक्त कार्य या शुल्क पहले स्पष्ट किए जाएँगे।</p>
+  <div class="policy-note"><strong>कृपया ध्यान दें:</strong> OTP, पासवर्ड, UPI PIN या बैंकिंग सुरक्षा कोड किसी के साथ साझा न करें। सरकारी शुल्क जहाँ संभव हो, संबंधित आधिकारिक पोर्टल पर स्वयं सत्यापित करके जमा करें।</div>
+ </div>
+</section>
+<section class="section credentials-section" id="credentials">
+ <div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">Business credentials · व्यवसाय संबंधी प्रमाण</div>
+   <h2>Evidence before <span class="gold">endorsement.</span></h2>
+   <p>इस सेक्शन में केवल ऐसे पंजीकरण, प्रमाणपत्र और कार्य-प्रमाण प्रकाशित किए जाएँगे जिनकी वैधता और विवरण जाँचे जा सकें।</p>
+  </div>
+  <div class="credential-panel reveal">
+   <div class="credential-mark">✓</div>
+   <div><h3>MSME / Udyam Registered Enterprise</h3>
+    <p><strong>Registered enterprise:</strong> SHANVI GROUP</p>
+    <p><strong>Unit name:</strong> SHANVI BUSINESS SOLUTIONS</p>
+    <p><strong>Udyam Registration Number:</strong> UDYAM-UK-05-0128571</p>
+    <p><strong>Enterprise classification:</strong> Micro (classification year 2026–27; as printed on the certificate)</p>
+    <p><strong>Major activity:</strong> Trading</p>
+    <p><strong>Registration date:</strong> 16 March 2026</p>
+    <p><strong>Registered location:</strong> Dehradun, Uttarakhand</p>
+    <p class="credential-muted">Details are reproduced from the Udyam Registration Certificate provided for review. / ये विवरण उपलब्ध कराए गए उद्यम पंजीकरण प्रमाणपत्र के अनुसार हैं।</p>
+   </div>
+  </div>
+  <p class="credential-foot">This Udyam registration is for the enterprise named SHANVI GROUP, with SHANVI BUSINESS SOLUTIONS shown as its unit. Udyam registration does not mean that the business is a government office, department or authorised government service centre. / यह पंजीकरण SHANVI GROUP के नाम पर है और SHANVI BUSINESS SOLUTIONS इसकी इकाई के रूप में दर्ज है। उद्यम पंजीकरण का अर्थ यह नहीं है कि व्यवसाय कोई सरकारी कार्यालय, विभाग या अधिकृत सरकारी सेवा केंद्र है।</p>
  </div>
 </section>
 
