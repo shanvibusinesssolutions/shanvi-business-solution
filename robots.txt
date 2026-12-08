@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shanvibusinesssolutions.github.io/shanvi-business-solution/sitemap.xml
